@@ -1,0 +1,3 @@
+- [JSON basics](https://www.playframework.com/documentation/2.8.0/ScalaJson#JSON-basics)
+- [Play Frameworkを使ったWebアプリケーション作成入門4日目](https://hexx.github.io/scala_text/introduction-of-web-application-4th-day.html#play-framework%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9Fweb%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E4%BD%9C%E6%88%90%E5%85%A5%E9%96%804%E6%97%A5%E7%9B%AE)
+- [playframework/play-json](https://github.com/playframework/play-json)
